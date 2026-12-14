@@ -1,0 +1,67 @@
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[1] count;
+qubit[4] work;
+bit[4] result;
+
+x work[0];
+barrier count[0];
+barrier work[0];
+barrier work[1];
+barrier work[2];
+barrier work[3];
+h count[0];
+barrier count[0];
+barrier work[0];
+barrier work[1];
+barrier work[2];
+barrier work[3];
+h count[0];
+h count[0];
+measure count[0] -> result[0];
+barrier count[0];
+barrier work[0];
+barrier work[1];
+barrier work[2];
+barrier work[3];
+reset count[0];
+h count[0];
+h count[0];
+measure count[0] -> result[1];
+barrier count[0];
+barrier work[0];
+barrier work[1];
+barrier work[2];
+barrier work[3];
+reset count[0];
+h count[0];
+ctrl @ swap count[0], work[2], work[3];
+ctrl @ swap count[0], work[1], work[2];
+ctrl @ swap count[0], work[0], work[1];
+ctrl @ swap count[0], work[2], work[3];
+ctrl @ swap count[0], work[1], work[2];
+ctrl @ swap count[0], work[0], work[1];
+h count[0];
+measure count[0] -> result[2];
+barrier count[0];
+barrier work[0];
+barrier work[1];
+barrier work[2];
+barrier work[3];
+reset count[0];
+h count[0];
+ctrl @ swap count[0], work[2], work[3];
+ctrl @ swap count[0], work[1], work[2];
+ctrl @ swap count[0], work[0], work[1];
+if (result[2] == true) {
+  p(-pi / 2) count[0];
+}
+h count[0];
+measure count[0] -> result[3];
+barrier count[0];
+barrier work[0];
+barrier work[1];
+barrier work[2];
+barrier work[3];
+
+// @columns [0,1,1,1,1,1,2,3,3,3,3,3,4,5,6,7,7,7,7,7,8,9,10,11,12,12,12,12,12,13,14,15,16,17,18,19,20,21,22,23,23,23,23,23,24,25,26,27,28,30,31,32,33,33,33,33,33]
