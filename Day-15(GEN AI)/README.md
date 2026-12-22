@@ -1,9 +1,7 @@
 # Day 15 - Generative AI: Concepts, Architectures, and Applications
 
 ## Session Overview
-Today's session focused on exploring **Generative AI (Gen AI)**, covering its foundational architectures, core modalities, and practical real-world applications. 
-
-As our regular trainer, Mr. Suhel Shaik, was unavailable today, the session was conducted by Mr. Lova Kumar, who introduced us to the evolving landscape of generative models and their role in modern software development and problem-solving.
+Today's session focused on exploring **Generative AI (Gen AI)**, covering its foundational architectures, core modalities, and practical real-world applications in modern software development and problem-solving.
 
 ## Core Topics Explored
 
@@ -37,3 +35,6 @@ Through this session, we gained a clearer understanding of the building blocks b
 
 ## Conclusion
 Generative AI is rapidly transforming how we build software, analyze data, and solve complex problems. Understanding both its underlying architectures and effective prompting strategies provides a strong foundation for applying AI responsibly and creatively in future projects.
+
+## Acknowledgments
+Special thanks to **GMR Institute of Technology (GMRIT)** and **Tekworks** for this learning opportunity, and to our trainers **Mr. Suhel Shaik** and **Mr. Lova Kumar** for their guidance and support.
